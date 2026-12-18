@@ -7,7 +7,11 @@ authors = [
     { name = "siddharth", email = "siddharthmanuka@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain>=1.7.0",
+    "langchain-groq>=1.2.1",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 tenk-assistant = "tenk_assistant:main"
