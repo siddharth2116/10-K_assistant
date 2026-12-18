@@ -1,5 +1,6 @@
 from langchain_core.language_models import GenericFakeChatModel
 from langchain_core.messages import AIMessage
+
 from tenk_assistant import llm
 
 
